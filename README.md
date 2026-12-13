@@ -47,6 +47,32 @@ i2r 플랫폼은 펌웨어, 서버, 문서, 배포 시스템이 하나로 연결
 - 센서 데이터는 클라우드와 연동하면서도, **판단과 제어는 현장(Edge)의 장치가 직접** 수행합니다.
 - 산업 현장의 PLC와 액추에이터부터 교육용 로봇(Otto)까지, 아래 저장소에서 필요한 부분을 골라 사용할 수 있습니다.
 
+### 🤖 방법 A: Claude Code로 하기 (중급용, AI가 업로드까지)
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/kdi6033/i2r/main/images/claude-code-flow.svg" alt="Claude Code로 i2r 기기 AI 자동 코딩하기: 1. 처음 시작할 때 'https://github.com/kdi6033/i2r 읽고 i2r 개발을 도와줘' → 2. 새 기능이 나왔을 때 '저장소를 최신으로 업데이트해 줘' → 그다음부터는 말(음성·글)만 하면 AI가 코드 작성·컴파일·업로드까지 자동 실행" width="780" />
+</div>
+
+Git, VS Code, Claude Code 확장을 설치하고, 빈 폴더를 VS Code로 연 뒤 Claude에게 아래처럼 말합니다.
+
+**1. 처음 시작할 때**
+```
+https://github.com/kdi6033/i2r 읽고 i2r 개발을 도와줘
+```
+
+**2. 새 기능이 나왔을 때** (처음 열었던 폴더에서)
+```
+저장소를 최신으로 업데이트해 줘
+```
+
+그다음부터는 원하는 동작을 한 문장으로 말하면 Claude가 코드 작성, 컴파일, 업로드까지 직접 합니다.
+
+```
+나: "i2r-03이야. 온도가 30도를 넘으면 출력 1을 켜고, 입력 1을 누르면 강제로 꺼 줘"
+```
+
+내가 만든 프로그램은 `my_sketches/` 폴더에 저장되고, 업데이트해도 그대로 남습니다.
+
 ## 🔷 1. IoT PLC (Physical · On-Device AI · Edge Controller Lineup)
 
 - 산업 현장에서 사용되는 **ESP32 기반 IoT PLC / Physical AI Controller** 라인업입니다.  
